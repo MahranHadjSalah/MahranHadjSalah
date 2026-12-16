@@ -1,0 +1,37 @@
+{
+  "username": "MahranHadjSalah",
+  "prompt": "mahranhadjsalah@github",
+  "sections": [
+    {
+      "title": null,
+      "rows": [
+        ["Name", "Mahran Hadj Salah"],
+        ["Role", "AI Engineer · Software Engineering Student"],
+        ["Focus", "Agentic AI, LLM/RAG, Multi-Agent Systems"],
+        ["Education", "Engineering Degree, Software Eng. @ ISIMS Sfax (2028)"],
+        ["Now", "Founder @ AutoReply · ex-AI Intern @ Your Best Solution"],
+        ["Award", "3rd place, MindShift 3.0 Hackathon (RightSize)"]
+      ]
+    },
+    {
+      "title": "Technical Stack",
+      "rows": [
+        ["Languages", "Python, JavaScript, SQL, Java, C"],
+        ["AI.LLM", "LangGraph, LangChain, CrewAI, AutoGen, RAG, GraphRAG"],
+        ["Models", "Claude, OpenAI, Gemini, Groq, Ollama, Hugging Face"],
+        ["Backend", "FastAPI, Node.js, Express, REST, SSE, Webhooks"],
+        ["Data", "pgvector, FAISS, Neo4j, PostgreSQL, Redis, MySQL"],
+        ["Cloud.Ops", "Docker, GitHub Actions, Nginx, Linux, Hetzner"]
+      ]
+    },
+    {
+      "title": "Contact",
+      "rows": [
+        ["Email", "mahranhadjsalah56@gmail.com"],
+        ["LinkedIn", "/in/mahran-hadj-salah"],
+        ["Portfolio", "portfolio-mahran.vercel.app"]
+      ]
+    }
+  ],
+  "tagline": "Building LLM agents and the products around them."
+}

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="557" viewBox="0 0 880 557" role="img" aria-labelledby="title desc">
+<title id="title">MahranHadjSalah GitHub profile</title>
+<desc id="desc">An animated terminal card listing role, focus, education, technical stack and contact details.</desc>
+<defs>
+<clipPath id="typewriter">
+<rect x="26" y="493" height="23" width="828">
+<animate attributeName="width" values="0;0;828" keyTimes="0;0.441;1" dur="2.86s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .6 .3 1"/>
+</rect>
+</clipPath>
+</defs>
+<style>
+text, tspan { white-space: pre; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+text { font-size: 15px; }
+.text { fill: #24292F; }
+.muted { fill: #57606A; }
+.key { fill: #0969DA; font-weight: 700; }
+.value { fill: #0550AE; }
+.accent { fill: #1A7F37; font-weight: 700; }
+.chrome { fill: #57606A; font-size: 13px; }
+.row { animation: reveal .5s cubic-bezier(.22,.61,.36,1) backwards; }
+@keyframes reveal { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+.typed { clip-path: url(#typewriter); animation: none; }
+.prompt { animation-delay: 2.86s !important; }
+.cursor { fill: #1A7F37; animation: blink 1.06s step-end infinite; }
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .row, .cursor { animation: none; } .typed { clip-path: none; } }
+</style>
+<rect x="0.5" y="0.5" width="879" height="556" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h855a12 12 0 0 1 12 12v26H0.5z" fill="#F6F8FA"/>
+<line x1="0.5" y1="38.5" x2="879.5" y2="38.5" stroke="#D0D7DE"/>
+<circle cx="24" cy="19.5" r="6" fill="#FF5F56"/>
+<circle cx="44" cy="19.5" r="6" fill="#FFBD2E"/>
+<circle cx="64" cy="19.5" r="6" fill="#27C93F"/>
+<text class="chrome" x="440" y="24" text-anchor="middle">mahranhadjsalah@github: ~</text>
+<text class="row" x="26" y="70" style="animation-delay:0.00s"><tspan class="accent">mahranhadjsalah@github</tspan><tspan class="muted"> ---------------------------------------------------------------------</tspan></text>
+<text class="row" x="26" y="93" style="animation-delay:0.07s"><tspan class="muted">. </tspan><tspan class="key">Name</tspan><tspan class="muted">: </tspan><tspan class="value">Mahran Hadj Salah</tspan></text>
+<text class="row" x="26" y="116" style="animation-delay:0.14s"><tspan class="muted">. </tspan><tspan class="key">Role</tspan><tspan class="muted">: </tspan><tspan class="value">AI Engineer · Software Engineering Student</tspan></text>
+<text class="row" x="26" y="139" style="animation-delay:0.21s"><tspan class="muted">. </tspan><tspan class="key">Focus</tspan><tspan class="muted">: </tspan><tspan class="value">Agentic AI, LLM/RAG, Multi-Agent Systems</tspan></text>
+<text class="row" x="26" y="162" style="animation-delay:0.28s"><tspan class="muted">. </tspan><tspan class="key">Education</tspan><tspan class="muted">: </tspan><tspan class="value">Engineering Degree, Software Eng. @ ISIMS Sfax (2028)</tspan></text>
+<text class="row" x="26" y="185" style="animation-delay:0.35s"><tspan class="muted">. </tspan><tspan class="key">Now</tspan><tspan class="muted">: </tspan><tspan class="value">Founder @ AutoReply · ex-AI Intern @ Your Best Solution</tspan></text>
+<text class="row" x="26" y="208" style="animation-delay:0.42s"><tspan class="muted">. </tspan><tspan class="key">Award</tspan><tspan class="muted">: </tspan><tspan class="value">3rd place, MindShift 3.0 Hackathon (RightSize)</tspan></text>
+<text class="row" x="26" y="239" style="animation-delay:0.49s"><tspan class="text">- Technical Stack</tspan><tspan class="muted"> --------------------------------------------------------------------------</tspan></text>
+<text class="row" x="26" y="262" style="animation-delay:0.56s"><tspan class="muted">. </tspan><tspan class="key">Languages</tspan><tspan class="muted">: </tspan><tspan class="value">Python, JavaScript, SQL, Java, C</tspan></text>
+<text class="row" x="26" y="285" style="animation-delay:0.63s"><tspan class="muted">. </tspan><tspan class="key">AI.LLM</tspan><tspan class="muted">: </tspan><tspan class="value">LangGraph, LangChain, CrewAI, AutoGen, RAG, GraphRAG</tspan></text>
+<text class="row" x="26" y="308" style="animation-delay:0.70s"><tspan class="muted">. </tspan><tspan class="key">Models</tspan><tspan class="muted">: </tspan><tspan class="value">Claude, OpenAI, Gemini, Groq, Ollama, Hugging Face</tspan></text>
+<text class="row" x="26" y="331" style="animation-delay:0.77s"><tspan class="muted">. </tspan><tspan class="key">Backend</tspan><tspan class="muted">: </tspan><tspan class="value">FastAPI, Node.js, Express, REST, SSE, Webhooks</tspan></text>
+<text class="row" x="26" y="354" style="animation-delay:0.84s"><tspan class="muted">. </tspan><tspan class="key">Data</tspan><tspan class="muted">: </tspan><tspan class="value">pgvector, FAISS, Neo4j, PostgreSQL, Redis, MySQL</tspan></text>
+<text class="row" x="26" y="377" style="animation-delay:0.91s"><tspan class="muted">. </tspan><tspan class="key">Cloud.Ops</tspan><tspan class="muted">: </tspan><tspan class="value">Docker, GitHub Actions, Nginx, Linux, Hetzner</tspan></text>
+<text class="row" x="26" y="408" style="animation-delay:0.98s"><tspan class="text">- Contact</tspan><tspan class="muted"> ----------------------------------------------------------------------------------</tspan></text>
+<text class="row" x="26" y="431" style="animation-delay:1.05s"><tspan class="muted">. </tspan><tspan class="key">Email</tspan><tspan class="muted">: </tspan><tspan class="value">mahranhadjsalah56@gmail.com</tspan></text>
+<text class="row" x="26" y="454" style="animation-delay:1.12s"><tspan class="muted">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="muted">: </tspan><tspan class="value">/in/mahran-hadj-salah</tspan></text>
+<text class="row" x="26" y="477" style="animation-delay:1.19s"><tspan class="muted">. </tspan><tspan class="key">Portfolio</tspan><tspan class="muted">: </tspan><tspan class="value">portfolio-mahran.vercel.app</tspan></text>
+<text class="row typed" x="26" y="508" style="animation-delay:1.26s"><tspan class="accent">$ echo </tspan><tspan class="text">"Building LLM agents and the products around them."</tspan></text>
+<text class="row prompt" x="26" y="531" style="animation-delay:1.33s"><tspan class="accent">$ </tspan><tspan class="cursor">█</tspan></text>
+</svg>
