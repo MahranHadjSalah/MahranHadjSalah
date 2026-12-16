@@ -2,7 +2,7 @@
 
 <img src="banner.svg" width="100%" alt="Mahran Hadj Salah — AI Engineer · Agentic AI & LLM/RAG" />
 
-# Hi, I'm Mahran 🇹🇳
+# Hi, I'm Mahran Hadj Salah
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=AI+Engineer;Agentic+AI+%26+LLM%2FRAG+Systems;Founder+%40+AutoReply;3rd+place+%40+MindShift+3.0+Hackathon;Building+LLM+agents+end+to+end." alt="Typing SVG" />
