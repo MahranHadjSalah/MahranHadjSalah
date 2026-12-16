@@ -9,7 +9,7 @@
 </a>
 
 <p>
-Software engineering student at <b>ISIMS Sfax</b> who builds LLM systems that run in <em>production</em> —<br>
+Software engineering student at <b>ISIMS Sfax</b> who builds LLM systems that run in <em>production</em>,<br>
 from retrieval and agent graphs down to Docker, Nginx and CI/CD.
 </p>
 
