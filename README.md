@@ -17,10 +17,8 @@ from retrieval and agent graphs down to Docker, Nginx and CI/CD.
 🤖 Founder of <b>AutoReply</b> (live AI sales agent)&nbsp; · &nbsp;🧠 ex-AI Engineering Intern at <b>Your Best Solution</b> (remote 🇨🇦)&nbsp; · &nbsp;🥉 <b>MindShift 3.0</b>
 </p>
 
-<a href="https://portfolio-mahran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolio--mahran.vercel.app-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mahran-hadj-salah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mahranhadjsalah56@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://portfolio-mahran.vercel.app/Mahran_Hadj_Salah_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
 
 </div>
 
