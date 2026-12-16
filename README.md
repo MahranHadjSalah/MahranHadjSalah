@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=190&section=header&text=Mahran%20Hadj%20Salah&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%26%20LLM%2FRAG&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="banner" />
+<img src="banner.svg" width="100%" alt="Mahran Hadj Salah — AI Engineer · Agentic AI & LLM/RAG" />
 
 # Hi, I'm Mahran 🇹🇳
 
